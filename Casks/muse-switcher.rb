@@ -1,6 +1,6 @@
 cask "muse-switcher" do
-  version "1.9.0"
-  sha256 "56ba2bf9f33372965bad694754ce32babed6c2c625dce4c2f164c2832e303703"
+  version "1.9.1"
+  sha256 "bbf0cc8329ea5e2f4a9cf0f05e731f14e726b3874b05667bf8515b7736ed973e"
 
   url "https://github.com/lucaisgrowing/muse-switcher/releases/download/v#{version}/Muse-Switcher-#{version}-macOS-arm64.dmg"
   name "Muse Switcher"
